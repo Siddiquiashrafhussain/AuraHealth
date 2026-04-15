@@ -1,0 +1,46 @@
+﻿src/components/habits/habits-client.tsx(44,5): error TS2322: Type 'Resolver<{ title: string; target_frequency?: unknown; }, any, { title: string; target_frequency: number; }>' is not assignable to type 'Resolver<{ title: string; target_frequency: number; }, any, { title: string; target_frequency: number; }>'.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'ResolverOptions<{ title: string; target_frequency: number; }>' is not assignable to type 'ResolverOptions<{ title: string; target_frequency?: unknown; }>'.
+      Type 'unknown' is not assignable to type 'number'.
+src/components/habits/habits-client.tsx(131,26): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/habits/habits-client.tsx(140,42): error TS2345: Argument of type '(data: HabitFormData) => Promise<void>' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ title: string; target_frequency: number; }'.
+      Type 'FieldValues' is missing the following properties from type '{ title: string; target_frequency: number; }': title, target_frequency
+src/components/meals/meals-client.tsx(45,5): error TS2322: Type 'Resolver<{ meal_name: string; calories: unknown; protein: unknown; carbs: unknown; fats: unknown; meal_time?: string | undefined; }, any, { meal_name: string; calories: number; protein: number; carbs: number; fats: number; meal_time?: string | undefined; }>' is not assignable to type 'Resolver<{ meal_name: string; calories: number; protein: number; carbs: number; fats: number; meal_time?: string | undefined; }, any, { meal_name: string; calories: number; protein: number; carbs: number; fats: number; meal_time?: string | undefined; }>'.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'ResolverOptions<{ meal_name: string; calories: number; protein: number; carbs: number; fats: number; meal_time?: string | undefined; }>' is not assignable to type 'ResolverOptions<{ meal_name: string; calories: unknown; protein: unknown; carbs: unknown; fats: unknown; meal_time?: string | undefined; }>'.
+      Type 'unknown' is not assignable to type 'number'.
+src/components/meals/meals-client.tsx(155,26): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/meals/meals-client.tsx(169,42): error TS2345: Argument of type '(data: MealFormData) => Promise<void>' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ meal_name: string; calories: number; protein: number; carbs: number; fats: number; meal_time?: string | undefined; }'.
+      Type 'FieldValues' is missing the following properties from type '{ meal_name: string; calories: number; protein: number; carbs: number; fats: number; meal_time?: string | undefined; }': meal_name, calories, protein, carbs, fats
+src/components/settings/settings-client.tsx(55,5): error TS2322: Type 'Resolver<{ full_name: string; age?: unknown; gender?: string | null | undefined; height_cm?: unknown; weight_kg?: unknown; health_goal?: string | null | undefined; }, any, { full_name: string; age?: number | null | undefined; gender?: string | ... 1 more ... | undefined; height_cm?: number | ... 1 more ... | undefin...' is not assignable to type 'Resolver<{ full_name: string; age?: number | null | undefined; gender?: string | null | undefined; height_cm?: number | null | undefined; weight_kg?: number | null | undefined; health_goal?: string | ... 1 more ... | undefined; }, any, { ...; }>'.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'ResolverOptions<{ full_name: string; age?: number | null | undefined; gender?: string | null | undefined; height_cm?: number | null | undefined; weight_kg?: number | null | undefined; health_goal?: string | ... 1 more ... | undefined; }>' is not assignable to type 'ResolverOptions<{ full_name: string; age?: unknown; gender?: string | null | undefined; height_cm?: unknown; weight_kg?: unknown; health_goal?: string | null | undefined; }>'.
+      Type 'unknown' is not assignable to type 'number | null | undefined'.
+src/components/settings/settings-client.tsx(188,42): error TS2345: Argument of type '(data: ProfileFormData) => Promise<void>' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ full_name: string; age?: number | null | undefined; gender?: string | null | undefined; height_cm?: number | null | undefined; weight_kg?: number | null | undefined; health_goal?: string | null | undefined; }'.
+      Property 'full_name' is missing in type 'FieldValues' but required in type '{ full_name: string; age?: number | null | undefined; gender?: string | null | undefined; height_cm?: number | null | undefined; weight_kg?: number | null | undefined; health_goal?: string | null | undefined; }'.
+src/components/settings/settings-client.tsx(272,32): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/shared/header.tsx(81,34): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/symptoms/symptoms-client.tsx(49,5): error TS2322: Type 'Resolver<{ symptom_name: string; severity: unknown; duration?: string | undefined; notes?: string | undefined; }, any, { symptom_name: string; severity: number; duration?: string | undefined; notes?: string | undefined; }>' is not assignable to type 'Resolver<{ symptom_name: string; severity: number; duration?: string | undefined; notes?: string | undefined; }, any, { symptom_name: string; severity: number; duration?: string | undefined; notes?: string | undefined; }>'.
+  Types of parameters 'options' and 'options' are incompatible.
+    Type 'ResolverOptions<{ symptom_name: string; severity: number; duration?: string | undefined; notes?: string | undefined; }>' is not assignable to type 'ResolverOptions<{ symptom_name: string; severity: unknown; duration?: string | undefined; notes?: string | undefined; }>'.
+      Type 'unknown' is not assignable to type 'number'.
+src/components/symptoms/symptoms-client.tsx(152,26): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
+src/components/symptoms/symptoms-client.tsx(161,42): error TS2345: Argument of type '(data: SymptomFormData) => Promise<void>' is not assignable to parameter of type 'SubmitHandler<TFieldValues>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Type 'TFieldValues' is not assignable to type '{ symptom_name: string; severity: number; duration?: string | undefined; notes?: string | undefined; }'.
+      Type 'FieldValues' is missing the following properties from type '{ symptom_name: string; severity: number; duration?: string | undefined; notes?: string | undefined; }': symptom_name, severity
+src/components/symptoms/symptoms-client.tsx(178,62): error TS7053: Element implicitly has an 'any' type because expression of type '0' can't be used to index type 'number | readonly number[]'.
+  Property '0' does not exist on type 'number | readonly number[]'.
+src/components/timeline/timeline-client.tsx(116,26): error TS2322: Type '{ children: Element; asChild: true; }' is not assignable to type 'IntrinsicAttributes & Props<unknown>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & Props<unknown>'.
